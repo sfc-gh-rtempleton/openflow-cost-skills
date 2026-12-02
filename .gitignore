@@ -1,0 +1,27 @@
+# Generated Openflow cost reports contain account usage, cost and object names
+reports/
+openflow_cost_*.html
+*.html
+
+# Compiled fast-path experiments and eval artifacts (contain account-specific results)
+*_compiled/
+evals/
+results.jsonl
+prompts.jsonl
+
+# Local scratch
+.temp/
+.migrated_worksheets/
+*.log
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Never commit credentials
+.env
+*.pem
+*.p8
+*token*
